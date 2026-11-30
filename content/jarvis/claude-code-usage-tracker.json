@@ -1,0 +1,47 @@
+{
+ "path": "/claude-code-usage-tracker/",
+ "title": "Claude Code Usage Tracker",
+ "h1": "Claude Code Usage Tracker",
+ "description": "Track how many tokens your Claude Code hooks use. The site shows real usage numbers, lets you set budgets, and helps you trim output so you stay within",
+ "html": "<h1>Claude Code Usage Tracker</h1>\n<p>Track how many tokens your Claude Code hooks use. The site shows real usage numbers, lets you set budgets, and helps you trim output so you stay within limits.</p>\n<h2>How it works for a single conversation</h2>\n<ol><li>Install the toolkit (plugin or full clone).</li><li>Run your Claude Code workflow.</li><li>The dashboard records every token count.</li><li>Use the replay command to see the numbers for that run.</li><li>Adjust your compaction window or output size to cut history re‑read by 75%.</li></ol>\n<h2>What you get</h2>\n<ul><li>Free, open‑source toolkit (Apache‑2.0).</li><li>All hooks, 3 strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li>Pro lifetime $49 (first 500 buyers) or Pro monthly $9/month.</li><li>Pro adds a hosted dashboard, Monday digest, weekly budget alert at 80%, Slack totals, up to 3 machines.</li><li>Nothing leaves your machine by default.</li><li>Requires Python 3.9+, works on macOS and Linux.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> How much can I save with the compaction window? <b>Answer:</b> On 135 real conversations it cut history re‑read by 75% and made limits last 4.0x longer; billed cost falls roughly 55‑70%.</p>\n<p><b>Question?</b> Do I need to pay to see my token usage? <b>Answer:</b> No. All tracking and replay features are free. Pro adds extra dashboards and alerts.</p>\n<p><b>Question?</b> Can I use it on multiple machines? <b>Answer:</b> Yes, Pro allows up to 3 machines.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/\">Get started with the Claude Code Usage Tracker</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How much can I save with the compaction window?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** On 135 real conversations it cut history re‑read by 75% and made limits last 4.0x longer; billed cost falls roughly 55‑70%.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Do I need to pay to see my token usage?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** No. All tracking and replay features are free. Pro adds extra dashboards and alerts.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I use it on multiple machines?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "claude code usage tracker",
+  "claude code save tokens",
+  "claude code hooks"
+ ],
+ "updated": "2026-11-30",
+ "draft_id": "d6fab52b91",
+ "source": "seo"
+}
