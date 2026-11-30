@@ -1,0 +1,45 @@
+{
+ "path": "/reduce-claude-code-token-usage/",
+ "title": "Reduce Claude Code Token Usage",
+ "h1": "Reduce Claude Code Token Usage",
+ "description": "Yes, tokentrim lets you cut Claude Code token usage on your own machine. Install the free toolkit, enable the compaction window, and watch your token",
+ "html": "<h1>Reduce Claude Code Token Usage</h1>\n<p>Yes, tokentrim lets you cut Claude Code token usage on your own machine. Install the free toolkit, enable the compaction window, and watch your token budget last longer.</p>\n<h2>How it works for a single Claude Code session</h2>\n<ol><li>Clone the repo or add the plugin.</li><li>Run Claude Code as usual; tokentrim automatically trims tool output and reads files in ranges.</li><li>Enable the “compaction window” (full install only) to summarize earlier conversation.</li><li>Use the <code>replay</code> command to see your own reduction numbers.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Free tier: all hooks, three strength profiles, replay command, local dashboard, daily budget guard, cold‑cache alert.</li><li>Pro lifetime: $49 one‑time (first 500 buyers).</li><li>Pro monthly: $9 per month.</li><li>Pro adds a hosted dashboard viewable on any device, a Monday digest, weekly budget alerts at 80%, Slack totals, and support for up to three machines.</li></ul>\n<h2>FAQ</h2>\n<p><b>Does anything leave my computer?</b> No. By default all processing stays on your machine.</p>\n<p><b>What Python version do I need?</b> Python 3.9 or newer; the toolkit is tested on macOS and Linux.</p>\n<p><b>How much can I expect to save?</b> On the author’s 135 real conversations, the compaction window cut history re‑read by 75%, extended limits by 4.0×, and reduced billed cost by roughly 55‑70%.</p>\n<p><a href=\"/tokentrim/\">Get started with tokentrim now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does anything leave my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. By default all processing stays on your machine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What Python version do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Python 3.9 or newer; the toolkit is tested on macOS and Linux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much can I expect to save?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the author’s 135 real conversations, the compaction window cut history re‑read by 75%, extended limits by 4.0×, and reduced billed cost by roughly 55‑70%."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "reduce claude code token usage"
+ ],
+ "updated": "2026-11-30",
+ "draft_id": "d1e1bb5ff7",
+ "source": "seo"
+}
