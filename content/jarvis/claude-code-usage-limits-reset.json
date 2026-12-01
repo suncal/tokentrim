@@ -1,0 +1,47 @@
+{
+ "path": "/claude-code-usage-limits-reset/",
+ "title": "Reset Claude Code usage limits with tokentrim",
+ "h1": "Reset Claude Code usage limits with tokentrim",
+ "description": "You can keep Claude Code within its usage limits by trimming the conversation history with tokentrim. The toolkit compacts earlier messages and stores the",
+ "html": "<h1>Reset Claude Code usage limits with tokentrim</h1>\n<p>You can keep Claude Code within its usage limits by trimming the conversation history with tokentrim. The toolkit compacts earlier messages and stores the shortened history locally, so you can continue working without hitting limits.</p>\n<h2>How tokentrim works for a single Claude Code session</h2>\n<ol><li><b>Install</b> the toolkit as a plugin or clone the repository.</li><li>After a conversation, run <code>tokentrim replay</code>.</li><li>The tool reads the conversation file, keeps only the most recent part, and rewrites the history.</li><li>The trimmed history is stored locally; nothing leaves your machine.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Free, open‑source</b> toolkit (Apache‑2.0).</li><li>All hooks, 3 strength profiles, replay command, local dashboard, daily budget guard, and cold‑cache alert.</li><li><b>Pro upgrade</b> (optional): $49 lifetime or $9/month. Pro adds a hosted dashboard, Monday digest, weekly budget alert at 80 %, Slack totals, and support for up to 3 machines.</li></ul>\n<h2>FAQ</h2>\n<p><b>Does resetting limits require an internet connection?</b> No. By default nothing leaves your machine; the reset happens locally.</p>\n<p><b>Will I see a measurable reduction in token usage?</b> On the author’s 135 real conversations, compaction cut history re‑read by 75 % and extended limits by about 4.0×, with overall billed cost dropping 55‑70 %.</p>\n<p><b>Can I use tokentrim on macOS and Linux?</b> Yes. It requires Python 3.9 or newer and is tested on both platforms.</p>\n<p><b>How do I see my trimmed history?</b> The local dashboard shows the current token budget and the history file location.</p>\n<p><b>Is there a team dashboard?</b> A shared team dashboard is in development; a paid team audit is available on request.</p>\n<h2>Next step</h2>\n<p>Install tokentrim from the GitHub repository and run <code>tokentrim replay</code> after your first Claude Code conversation to start trimming. Visit the <a href=\"https://suncal.github.io/tokentrim/\">installation page</a> for detailed instructions.</p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does resetting limits require an internet connection?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. By default nothing leaves your machine; the reset happens locally."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will I see a measurable reduction in token usage?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On the author’s 135 real conversations, compaction cut history re‑read by 75 % and extended limits by about 4.0×, with overall billed cost dropping 55‑70 %."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use tokentrim on macOS and Linux?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It requires Python 3.9 or newer and is tested on both platforms."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "claude code usage limits reset",
+  "claude code pro limit reached",
+  "claude code compaction"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "d2c66cffd9",
+ "source": "seo"
+}
