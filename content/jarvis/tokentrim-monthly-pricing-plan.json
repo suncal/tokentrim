@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-monthly-pricing-plan/",
+ "title": "tokentrim monthly pricing plan",
+ "h1": "tokentrim monthly pricing plan",
+ "description": "tokentrim is a free, open‑source toolkit that trims Claude Code output, reads files in ranges, and spools long output to disk. The monthly plan adds a",
+ "html": "<h1>tokentrim monthly pricing plan</h1>\n<p>tokentrim is a free, open‑source toolkit that trims Claude Code output, reads files in ranges, and spools long output to disk. The monthly plan adds a hosted dashboard, budget alerts, and Slack totals.</p>\n<h2>How the monthly plan works for a solo developer</h2>\n<ol><li>Install the full toolkit via <code>git clone</code> or as a plugin.</li><li>Enable the Pro features by subscribing to the $9/month plan.</li><li>Use the hosted dashboard on any device to view your token usage, daily budget guard, and Slack totals.</li><li>Receive a weekly budget alert when you hit 80 % of your limit.</li><li>Continue working with the same local hooks and compaction window; nothing leaves your machine by default.</li></ol>\n<h2>What you get with the monthly plan</h2>\n<ul><li>Hosted dashboard on any device</li><li>Monday digest email</li><li>Weekly budget alert at 80 %</li><li>Slack totals integration</li><li>Use on up to 3 machines</li></ul>\n<p>All core hooks, replay, and the dashboard remain free. The monthly fee is $9/month.</p>\n<h2>FAQ</h2>\n<p><b>What does the monthly plan add?</b> It adds a hosted dashboard, weekly digest, budget alerts, Slack totals, and support for up to 3 machines.</p>\n<p><b>Do I need to install anything extra?</b> No. After subscribing, the hosted dashboard is available at the same URL, and the rest of the toolkit stays local.</p>\n<p><b>Is my data safe?</b> Nothing leaves your machine by default. The hosted dashboard only shows usage stats; no code or tokens are sent outside your network.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-monthly-pricing-plan/\">Get started with the monthly plan →</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the monthly plan add?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It adds a hosted dashboard, weekly digest, budget alerts, Slack totals, and support for up to 3 machines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to install anything extra?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. After subscribing, the hosted dashboard is available at the same URL, and the rest of the toolkit stays local."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my data safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing leaves your machine by default. The hosted dashboard only shows usage stats; no code or tokens are sent outside your network."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim monthly pricing plan"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "d4c889dc1a",
+ "source": "seo"
+}
