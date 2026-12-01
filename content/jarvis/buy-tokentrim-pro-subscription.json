@@ -1,0 +1,45 @@
+{
+ "path": "/buy-tokentrim-pro-subscription/",
+ "title": "Buy Tokentrim Pro Subscription",
+ "h1": "Buy Tokentrim Pro Subscription",
+ "description": "Yes, you can buy the Tokentrim Pro subscription right here. The page lets you choose a monthly or lifetime plan and completes the purchase securely.",
+ "html": "<h1>Buy Tokentrim Pro Subscription</h1>\n<p>Yes, you can buy the Tokentrim Pro subscription right here. The page lets you choose a monthly or lifetime plan and completes the purchase securely.</p>\n<h2>How to add Pro to your existing Tokentrim install</h2>\n<ol><li>Open the Tokentrim dashboard at <b>/tokentrim/claude-code-token-dashboard/</b>.</li><li>Click <b>Upgrade</b> and select either <b>Pro monthly $9/month</b> or <b>Pro lifetime $49</b>.</li><li>Confirm the payment through Polar.</li><li>After the transaction, the hosted dashboard, Monday digest, and Slack totals appear automatically on any of your devices.</li></ol>\n<h2>What you get with Tokentrim Pro</h2>\n<ul><li>Hosted dashboard that works on any device.</li><li>Monday digest and weekly budget alert at 80 % usage.</li><li>Slack totals for quick team visibility.</li><li>Support for up to <b>3 machines</b>.</li><li>All free features remain: three strength profiles, replay command, daily budget guard, cold‑cache alert.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the Pro subscription cost?</b> You can pay <b>$9 per month</b> or a one‑time <b>$49</b> lifetime fee (limited to the first 500 buyers).</p>\n<p><b>Will any data leave my computer?</b> By default nothing leaves your machine. The hosted dashboard is the only cloud component and it only displays the data you choose to sync.</p>\n<p><b>Do I need to reinstall Tokentrim after buying Pro?</b> No. The upgrade unlocks the Pro features in your existing local installation.</p>\n<p><a href=\"/tokentrim/buy-tokentrim-pro-subscription/\">Proceed to purchase Tokentrim Pro</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the Pro subscription cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "You can pay **$9 per month** or a one‑time **$49** lifetime fee (limited to the first 500 buyers)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will any data leave my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By default nothing leaves your machine. The hosted dashboard is the only cloud component and it only displays the data you choose to sync."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to reinstall Tokentrim after buying Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The upgrade unlocks the Pro features in your existing local installation."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy tokentrim pro subscription"
+ ],
+ "updated": "2026-12-01",
+ "draft_id": "dc1ae633a2",
+ "source": "seo"
+}
