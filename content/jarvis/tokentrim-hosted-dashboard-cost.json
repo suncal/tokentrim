@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-hosted-dashboard-cost/",
+ "title": "tokentrim hosted dashboard cost",
+ "h1": "tokentrim hosted dashboard cost",
+ "description": "Tokentrim is a free, local toolkit that trims Claude Code output. If you want a shared view of usage and alerts, the hosted dashboard is available for a",
+ "html": "<h1>tokentrim hosted dashboard cost</h1>\n<p>Tokentrim is a free, local toolkit that trims Claude Code output. If you want a shared view of usage and alerts, the hosted dashboard is available for a one‑time fee or monthly subscription.</p>\n<h2>How it works</h2>\n<ol><li>Install the free toolkit on each machine (Python 3.9+ on macOS or Linux).</li><li>Purchase the Pro plan to enable the hosted dashboard.</li><li>Log in from any device to see real‑time token usage, a daily budget guard, and a Monday digest.</li><li>Receive a Slack total and an 80 % budget alert when usage approaches the limit.</li><li>Manage up to three machines from a single dashboard.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Free tier</b>: all hooks, three strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li><b>Pro lifetime</b>: $49 (first 500 buyers).</li><li><b>Pro monthly</b>: $9 / month.</li></ul>\n<p>Pro adds a hosted dashboard on any device, Monday digest, weekly budget with 80 % alert, Slack totals, and support for up to three machines.</p>\n<h2>FAQ</h2>\n<p><b>Does the hosted dashboard cost extra if I already have the free toolkit?</b> Yes. The dashboard is part of the Pro plan, which starts at $49 lifetime or $9/month.</p>\n<p><b>Can I use the dashboard with more than three machines?</b> The current Pro plan limits you to three machines. A team dashboard is in development; a paid audit is available on request.</p>\n<p><b>Will my data leave my machine?</b> Nothing leaves your machine by default. The hosted dashboard only shows aggregated usage; no raw data is transmitted.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-hosted-dashboard-cost/\">Get the hosted dashboard now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does the hosted dashboard cost extra if I already have the free toolkit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The dashboard is part of the Pro plan, which starts at $49 lifetime or $9/month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the dashboard with more than three machines?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The current Pro plan limits you to three machines. A team dashboard is in development; a paid audit is available on request."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my data leave my machine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing leaves your machine by default. The hosted dashboard only shows aggregated usage; no raw data is transmitted."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim hosted dashboard cost"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "d23510250e",
+ "source": "seo"
+}
