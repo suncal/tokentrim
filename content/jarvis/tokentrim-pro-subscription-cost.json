@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-subscription-cost/",
+ "title": "tokentrim pro subscription cost",
+ "h1": "tokentrim pro subscription cost",
+ "description": "Tokentrim Pro gives you a hosted dashboard, Monday digests, weekly budget alerts at 80%, Slack totals, and support for up to 3 machines. The subscription",
+ "html": "<h1>tokentrim pro subscription cost</h1>\n<p>Tokentrim Pro gives you a hosted dashboard, Monday digests, weekly budget alerts at 80%, Slack totals, and support for up to 3 machines. The subscription is $49 for a lifetime purchase or $9/month for a recurring plan.</p>\n<h2>How it works for a developer who runs Claude Code on multiple machines</h2>\n<ol><li>Install the free toolkit on each machine (Python 3.9+ on macOS or Linux).</li><li>Sign up for Pro on the dashboard page.</li><li>Connect your machines; the hosted dashboard syncs usage across all of them.</li><li>Set a weekly budget; you’ll get an alert when you reach 80 % of that limit.</li><li>Receive a Monday digest of token usage and cost.</li><li>View Slack totals if you link your workspace.</li></ol>\n<h2>What you get / what it costs</h2>\n<ul><li><b>Hosted dashboard</b> on any device.</li><li><b>Monday digest</b> of token usage.</li><li><b>Weekly budget alert</b> at 80 % of your set limit.</li><li><b>Slack totals</b> integration.</li><li><b>Up to 3 machines</b> connected.</li><li><b>Lifetime plan</b>: $49 (first 500 buyers).</li><li><b>Monthly plan</b>: $9/month.</li></ul>\n<p>All data stays on your machine unless you opt into the hosted dashboard.</p>\n<h2>FAQ</h2>\n<p><b>What is the difference between the free and Pro plans?</b> The free plan includes all hooks, 3 strength profiles, replay, dashboard, daily budget guard, and cold‑cache alert. Pro adds a hosted dashboard, digest emails, weekly budget alerts, Slack totals, and multi‑machine support.</p>\n<p><b>Does Pro increase my token usage limits?</b> Pro does not change Claude Code’s limits. It extends your ability to monitor and manage usage across machines, helping you stay within budget.</p>\n<p><b>Can I downgrade from Pro to free later?</b> Yes. You can cancel the subscription at any time and revert to the free toolkit.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-pro-subscription-cost/\">Get your tokentrim Pro subscription</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between the free and Pro plans?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The free plan includes all hooks, 3 strength profiles, replay, dashboard, daily budget guard, and cold‑cache alert. Pro adds a hosted dashboard, digest emails, weekly budget alerts, Slack totals, and multi‑machine support."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Pro increase my token usage limits?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pro does not change Claude Code’s limits. It extends your ability to monitor and manage usage across machines, helping you stay within budget."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I downgrade from Pro to free later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can cancel the subscription at any time and revert to the free toolkit."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro subscription cost",
+  "tokentrim pro dashboard pricing",
+  "tokentrim pro budget alert pricing"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "de7df155cb",
+ "source": "seo"
+}
