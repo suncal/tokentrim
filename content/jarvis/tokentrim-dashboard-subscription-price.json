@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-dashboard-subscription-price/",
+ "title": "tokentrim dashboard subscription price",
+ "h1": "tokentrim dashboard subscription price",
+ "description": "You can add a hosted tokentrim dashboard by subscribing to the Pro plan. The dashboard works on any device and includes budget alerts.",
+ "html": "<h1>tokentrim dashboard subscription price</h1>\n<p>You can add a hosted tokentrim dashboard by subscribing to the Pro plan. The dashboard works on any device and includes budget alerts.</p>\n<h2>How to enable the hosted dashboard</h2>\n<ol><li>Install the full tokentrim toolkit (git clone) so the compaction window is active.</li><li>Open the dashboard page at <b>/tokentrim/claude-code-token-dashboard/</b>.</li><li>Click “Subscribe” and choose the Pro monthly option.</li><li>After payment, the hosted dashboard appears on your devices and you can add up to three machines.</li></ol>\n<h2>What you get and what it costs</h2>\n<ul><li><b>Pro monthly</b> – $9 per month, billed through Polar.</li><li>Includes a hosted dashboard accessible from any device, a Monday digest, weekly budget alerts at 80%, Slack totals, and support for up to three machines.</li><li>The free version already provides all hooks, three strength profiles, replay, a local dashboard, daily budget guard, and cold‑cache alerts.</li></ul>\n<h2>FAQ</h2>\n<p><b>Is the subscription a one‑time purchase?</b> No. The $9 price is a recurring monthly charge.</p>\n<p><b>Can I use the hosted dashboard on multiple computers?</b> Yes. The Pro plan lets you run the dashboard on up to three machines simultaneously.</p>\n<p><b>What happens if I stop paying?</b> Your hosted dashboard access and the Pro‑only alerts will be disabled, but the local toolkit remains fully functional and free.</p>\n<p><a href=\"/tokentrim/claude-code-token-dashboard/\">Subscribe to the Pro dashboard</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is the subscription a one‑time purchase?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The $9 price is a recurring monthly charge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the hosted dashboard on multiple computers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The Pro plan lets you run the dashboard on up to three machines simultaneously."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens if I stop paying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your hosted dashboard access and the Pro‑only alerts will be disabled, but the local toolkit remains fully functional and free."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim dashboard subscription price"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "d8a2278e5e",
+ "source": "seo"
+}
