@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-lifetime-purchase/",
+ "title": "Tokentrim Pro Lifetime Purchase",
+ "h1": "Tokentrim Pro Lifetime Purchase",
+ "description": "Tokentrim Pro gives you a paid, lifetime license for the full toolkit. You pay once and keep the Pro features forever. The Pro license unlocks a hosted",
+ "html": "<h1>Tokentrim Pro Lifetime Purchase</h1>\n<p>Tokentrim Pro gives you a paid, lifetime license for the full toolkit. You pay once and keep the Pro features forever. The Pro license unlocks a hosted dashboard, daily budget guard, and other extras that help you manage Claude Code usage across your devices.</p>\n<h2>How it works for a developer using multiple machines</h2>\n<ol><li>Install the free plugin on each machine with <code>pip install tokentrim</code>.</li><li>Run the full Git‑clone install on one machine to enable the compaction window.</li><li>Open the hosted dashboard on any device to see real‑time token usage, daily limits, and budget alerts.</li><li>When you hit the 80 % alert, the dashboard shows a Slack notification.</li><li>You can use up to 3 machines under one Pro license, all sharing the same token budget.</li></ol>\n<h2>What you get / what it costs / limits</h2>\n<ul><li><b>Lifetime license</b>: $49, one‑time payment.</li><li><b>Hosted dashboard</b>: view token usage from any device.</li><li><b>Daily budget guard</b>: stops usage when you reach the set limit.</li><li><b>Slack totals</b>: receive a summary of token usage each day.</li><li><b>Weekly budget alert</b>: gets triggered at 80 % of the weekly quota.</li><li><b>Up to 3 machines</b>: share the same Pro license across devices.</li><li><b>No data leaves your machine</b> unless you choose to share it via the dashboard.</li></ul>\n<p>All Pro features are available after the $49 purchase. No monthly fees are required.</p>\n<h2>FAQ</h2>\n<p><b>Question?</b> How do I upgrade from the free version to Pro? <b>Answer:</b> Visit the Pro purchase page and click “Buy Lifetime”. The license key is emailed to you and you can activate it in the dashboard.</p>\n<p><b>Question?</b> Can I use Pro on more than one machine? <b>Answer:</b> Yes, you can activate the same license on up to 3 machines. The dashboard will sync usage across them.</p>\n<p><b>Question?</b> What happens if I exceed my token budget? <b>Answer:</b> The daily budget guard will stop further requests. The dashboard will show an alert and you can adjust the limit or pause usage.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-pro-lifetime-purchase/\">Buy Tokentrim Pro Lifetime</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "How do I upgrade from the free version to Pro?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Visit the Pro purchase page and click “Buy Lifetime”. The license key is emailed to you and you can activate it in the dashboard.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I use Pro on more than one machine?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Yes, you can activate the same license on up to 3 machines. The dashboard will sync usage across them.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "What happens if I exceed my token budget?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro lifetime purchase",
+  "tokentrim pro upgrade options",
+  "tokentrim pro for multiple machines"
+ ],
+ "updated": "2026-12-02",
+ "draft_id": "d4d47c2d58",
+ "source": "seo"
+}
