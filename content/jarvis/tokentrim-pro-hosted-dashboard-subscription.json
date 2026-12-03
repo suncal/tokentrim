@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-hosted-dashboard-subscription/",
+ "title": "tokentrim pro hosted dashboard subscription",
+ "h1": "tokentrim pro hosted dashboard subscription",
+ "description": "tokentrim Pro adds a hosted dashboard that shows your Claude Code token usage, budget alerts, and weekly digests from any device.",
+ "html": "<h1>tokentrim pro hosted dashboard subscription</h1>\n<p>tokentrim Pro adds a hosted dashboard that shows your Claude Code token usage, budget alerts, and weekly digests from any device.</p>\n<h2>How it works for a single‑machine user</h2>\n<ol><li>Install the free toolkit as a plugin or by cloning the repo.</li><li>Pay the Pro monthly fee of $9.</li><li>A hosted dashboard is created and linked to your account.</li><li>Open the dashboard from any computer or phone to see live usage and alerts.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Hosted dashboard on any device.</li><li>Monday digest and weekly budget alert at 80 % of your daily limit.</li><li>Slack totals (optional).</li><li>Up to 3 machines can share the same Pro subscription.</li><li>All free features remain: Claude Code hooks, 3 strength profiles, replay command, local dashboard, daily‑budget guard, cold‑cache alert.</li></ul>\n<p>Pricing: $9 per month, billed monthly.</p>\n<h2>FAQ</h2>\n<p><b>What does the hosted dashboard show?</b> It displays your current token usage, daily‑budget guard status, and a weekly summary of consumption.</p>\n<p><b>Can I use the dashboard on multiple machines?</b> Yes, the same Pro subscription works on up to three machines.</p>\n<p><b>Will any data leave my computer?</b> All token processing stays on your machine by default.</p>\n<p><b>How do I subscribe?</b> Click the link below to start your Pro subscription.</p>\n<p><a href=\"/tokentrim/tokentrim-pro-hosted-dashboard-subscription/\">Subscribe to the tokentrim Pro hosted dashboard</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the hosted dashboard show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It displays your current token usage, daily‑budget guard status, and a weekly summary of consumption."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the dashboard on multiple machines?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, the same Pro subscription works on up to three machines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will any data leave my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All token processing stays on your machine by default."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro hosted dashboard subscription",
+  "tokentrim pro monthly billing",
+  "tokentrim pro monthly fee"
+ ],
+ "updated": "2026-12-03",
+ "draft_id": "d38ab18070",
+ "source": "seo"
+}
