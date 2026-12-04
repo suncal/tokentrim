@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-pricing-calculator/",
+ "title": "Tokentrim Pro Pricing Calculator",
+ "h1": "Tokentrim Pro Pricing Calculator",
+ "description": "Use this page to see how much the Pro version of Tokentrim will cost you. It shows the one‑time $49 lifetime fee for the first 500 buyers and the $9/month",
+ "html": "<h1>Tokentrim Pro Pricing Calculator</h1>\n<p>Use this page to see how much the Pro version of Tokentrim will cost you. It shows the one‑time $49 lifetime fee for the first 500 buyers and the $9/month subscription for ongoing use.</p>\n<h2>How the calculator works for you</h2>\n<ol><li>Open the <b>Tokentrim Pro Pricing Calculator</b> page.</li><li>Choose whether you want the one‑time lifetime purchase or the monthly plan.</li><li>The calculator displays the exact amount you’ll pay, including any applicable discounts for early buyers.</li><li>Click <b>Proceed</b> to go to the payment page.</li></ol>\n<h2>What you get with Pro</h2>\n<ul><li>Hosted dashboard on any device.</li><li>Monday digest email.</li><li>Weekly budget alert at 80%.</li><li>Slack totals integration.</li><li>Support for up to 3 machines.</li><li>All free features plus the Pro extras.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> Does the Pro version keep my data local? <b>Answer:</b> Nothing leaves your machine by default; only the hosted dashboard syncs with your account.</p>\n<p><b>Question?</b> Can I switch from free to Pro later? <b>Answer:</b> Yes. Upgrade at any time through the dashboard.</p>\n<p><b>Question?</b> Is there a trial period? <b>Answer:</b> No trial, but you can start with the free version and upgrade when ready.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-pro-pricing-calculator/\">Try the Tokentrim Pro Pricing Calculator now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Does the Pro version keep my data local?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Nothing leaves your machine by default; only the hosted dashboard syncs with your account.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Can I switch from free to Pro later?"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Answer:** Yes. Upgrade at any time through the dashboard.\n\n**Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Is there a trial period?"
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro pricing calculator",
+  "tokentrim pro slack integration price",
+  "tokentrim pro monday digest cost"
+ ],
+ "updated": "2026-12-04",
+ "draft_id": "d4106e5f37",
+ "source": "seo"
+}
