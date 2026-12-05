@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-license-key/",
+ "title": "tokentrim Pro license key",
+ "h1": "tokentrim Pro license key",
+ "description": "You can purchase a tokentrim Pro license key on this page. The key activates the Pro features listed in the fact sheet.",
+ "html": "<h1>tokentrim Pro license key</h1>\n<p>You can purchase a tokentrim Pro license key on this page. The key activates the Pro features listed in the fact sheet.</p>\n<h2>How to activate Pro</h2>\n<ol><li>Open the purchase page and choose either the one‑time $49 lifetime option or the $9 / month subscription.</li><li>After payment you receive a license key by email from Polar.</li><li>Run <code>tokentrim activate &lt;key&gt;</code> in a Python 3.9+ environment.</li><li>The Pro features become available in your local dashboard.</li></ol>\n<h2>What the Pro license adds</h2>\n<ul><li>Hosted dashboard that you can reach from any device.</li><li>Monday digest and weekly budget alerts that trigger at 80 % usage.</li><li>Slack totals showing daily token spend.</li><li>Ability to use the same license on up to <b>3 machines</b>.</li><li>All free features remain: three strength profiles, replay command, daily budget guard, cold‑cache alert.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the Pro license enable that the free version does not?</b> It provides a hosted, cross‑device dashboard, automated weekly and daily budget alerts, Slack reporting, and multi‑machine support (up to three machines).</p>\n<p><b>Is there a trial or discount code for Pro?</b> No trial or discount code is offered. You can buy the lifetime license for $49 (first 500 buyers) or subscribe for $9 per month.</p>\n<p><b>Will any of my data leave my computer when I use the hosted dashboard?</b> By default nothing leaves your machine. The hosted dashboard only shows data you choose to sync and does not upload raw conversation content.</p>\n<h2>Next step</h2>\n<p>Click the purchase button below to obtain your Pro license key and start using the enhanced features.</p>\n<p><a href=\"/tokentrim/\">Buy a tokentrim Pro license key</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the Pro license enable that the free version does not?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It provides a hosted, cross‑device dashboard, automated weekly and daily budget alerts, Slack reporting, and multi‑machine support (up to three machines)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a trial or discount code for Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No trial or discount code is offered. You can buy the lifetime license for $49 (first 500 buyers) or subscribe for $9 per month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will any of my data leave my computer when I use the hosted dashboard?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By default nothing leaves your machine. The hosted dashboard only shows data you choose to sync and does not upload raw conversation content."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro license key",
+  "tokentrim pro discount code",
+  "tokentrim pro free trial"
+ ],
+ "updated": "2026-12-05",
+ "draft_id": "d46d8224ea",
+ "source": "seo"
+}
