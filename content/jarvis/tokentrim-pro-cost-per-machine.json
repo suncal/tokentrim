@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-cost-per-machine/",
+ "title": "tokentrim pro cost per machine",
+ "h1": "tokentrim pro cost per machine",
+ "description": "tokentrim Pro costs $9 per month, or a one‑time $49 lifetime license for the first 500 buyers. You can install the Pro features on up to 3 machines and",
+ "html": "<h1>tokentrim pro cost per machine</h1>\n<p>tokentrim Pro costs $9 per month, or a one‑time $49 lifetime license for the first 500 buyers. You can install the Pro features on up to 3 machines and get a hosted dashboard, budget alerts and Slack totals.</p>\n<h2>How it works for a single machine</h2>\n<ol><li>Install the full tokentrim toolkit (<code>git clone</code> or plugin) on your computer.</li><li>Activate the Pro license (enter the key you receive after purchase).</li><li>The hosted dashboard appears on any device, showing your Claude Code token usage.</li><li>Daily budget guard and cold‑cache alerts start protecting your limits automatically.</li></ol>\n<h2>What you get and what it costs</h2>\n<ul><li><b>Free tier</b>: all hooks, 3 strength profiles, replay command, local dashboard, daily budget guard, cold‑cache alert.</li><li><b>Pro monthly</b>: $9 / month, up to 3 machines, hosted dashboard, Monday digest, weekly budget alert at 80 %, Slack totals.</li><li><b>Pro lifetime</b>: $49 one‑time payment for the first 500 buyers, same features as the monthly plan, no recurring fees.</li></ul>\n<h2>FAQ</h2>\n<p><b>What is the renewal price for tokentrim Pro?</b> The monthly renewal price is $9 / month.</p>\n<p><b>What payment options are available?</b> Payments are processed through Polar. You can pay the $9 monthly fee or the $49 lifetime fee with the methods supported by Polar.</p>\n<p><b>Can I use Pro on more than three machines?</b> Pro supports up to 3 machines per license.</p>\n<p><a href=\"/tokentrim/tokentrim-pro-cost-per-machine/\">Get started with tokentrim Pro on your machine</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the renewal price for tokentrim Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The monthly renewal price is $9 / month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What payment options are available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Payments are processed through Polar. You can pay the $9 monthly fee or the $49 lifetime fee with the methods supported by Polar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Pro on more than three machines?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pro supports up to 3 machines per license."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro cost per machine",
+  "tokentrim pro renewal price",
+  "tokentrim pro payment options"
+ ],
+ "updated": "2026-12-06",
+ "draft_id": "d044d504b1",
+ "source": "seo"
+}
