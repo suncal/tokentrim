@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-upgrade-from-free/",
+ "title": "Upgrade Tokentrim from Free to Pro",
+ "h1": "Upgrade Tokentrim from Free to Pro",
+ "description": "You can move from the free toolkit to Tokentrim Pro by purchasing a license and then adding the Pro files to your existing install. The purchase gives you",
+ "html": "<h1>Upgrade Tokentrim from Free to Pro</h1>\n<p>You can move from the free toolkit to Tokentrim Pro by purchasing a license and then adding the Pro files to your existing install. The purchase gives you a hosted dashboard, budget alerts, Slack totals and support for up to three machines.</p>\n<h2>How to purchase</h2>\n<ol><li>Open the <b>Tokentrim Pro</b> checkout page on Polar.</li><li>Choose either the one‑time $49 lifetime license (available to the first 500 buyers) or the $9 / month subscription.</li><li>Complete the payment. Polar will email you a receipt and a download link for the Pro package.</li></ol>\n<h2>Adding Pro to your install</h2>\n<ol><li>Download the Pro package from the receipt email.</li><li>If you installed Tokentrim as a plugin, replace the plugin folder with the Pro version.</li><li>If you installed from source, copy the Pro files into the same directory where you cloned the free repository.</li><li>Restart your Tokentrim session. The new dashboard and budget features will appear.</li></ol>\n<h2>What you get with Pro</h2>\n<ul><li>Hosted dashboard that works on any device.</li><li>Monday digest and weekly budget alerts that trigger at 80 % of your daily budget.</li><li>Slack totals for easy monitoring.</li><li>Ability to run Pro on up to <b>3 machines</b>.</li><li>All free features remain: hooks, three strength profiles, replay command, local dashboard, daily budget guard, cold‑cache alert.</li></ul>\n<p>Nothing leaves your machine unless you enable the hosted dashboard. The toolkit requires <b>Python 3.9</b> or newer and runs on macOS and Linux.</p>\n<h2>FAQ</h2>\n<p><b>How is the purchase handled?</b> Payments are processed by Polar. After payment you receive a receipt and a link to download the Pro files.</p>\n<p><b>Do I need to reinstall Tokentrim after buying Pro?</b> No. You only need to copy the Pro files into your existing installation and restart the program.</p>\n<p><b>Will my data be sent to a server?</b> By default all processing stays on your computer. Only the optional hosted dashboard communicates with a server.</p>\n<p><b>Can I use Pro on multiple machines?</b> Yes, the license covers up to <b>3 machines</b>.</p>\n<p><b>What Python version is required?</b> Python 3.9 or newer, the same version required for the free toolkit.</p>\n<p>Ready to add the hosted dashboard and budget alerts? <a href=\"/tokentrim/\">Purchase Tokentrim Pro</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How is the purchase handled?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Payments are processed by Polar. After payment you receive a receipt and a link to download the Pro files."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to reinstall Tokentrim after buying Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. You only need to copy the Pro files into your existing installation and restart the program."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my data be sent to a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By default all processing stays on your computer. Only the optional hosted dashboard communicates with a server."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro upgrade from free",
+  "tokentrim pro purchase instructions",
+  "tokentrim pro checkout process"
+ ],
+ "updated": "2026-12-06",
+ "draft_id": "d4e9dab594",
+ "source": "seo"
+}
