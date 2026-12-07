@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-free-4-0x-limit-extension/",
+ "title": "tokentrim free 4.0x limit extension",
+ "h1": "tokentrim free 4.0x limit extension",
+ "description": "Yes. tokentrim is a free, open‑source toolkit that lets you extend Claude Code limits up to 4.0 × longer on your own machine. Install the full version,",
+ "html": "<h1>tokentrim free 4.0x limit extension</h1>\n<p>Yes. tokentrim is a free, open‑source toolkit that lets you extend Claude Code limits up to 4.0 × longer on your own machine. Install the full version, enable the compaction window, and watch your token budget stretch.</p>\n<h2>How it works for a single Claude Code session</h2>\n<ol><li>Clone the repo or add the plugin to your environment.</li><li>Turn on the “compaction window” hook (only the full install provides it).</li><li>Run your Claude Code prompt as usual. tokentrim trims the output, reads files in ranges, and spools long output to disk.</li><li>Use the <code>replay</code> command to see your own savings numbers.</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Free tier includes all hooks, three strength profiles, replay, dashboard, daily budget guard, and cold‑cache alert.</li><li>Pro lifetime upgrade is $49 (first 500 buyers) or $9 / month, adding a hosted dashboard, Monday digest, weekly budget alerts at 80 % usage, Slack totals, and support for up to three machines.</li><li>Nothing leaves your machine unless you enable the hosted dashboard.</li></ul>\n<h2>FAQ</h2>\n<p><b>Does the free version already reduce cost?</b> Yes. On the author’s 135 real conversations the free compaction saved 55‑70 % of billed cost, with a 6.9 % reduction from output trimming alone.</p>\n<p><b>What Python version do I need?</b> Python 3.9 or newer. The toolkit is tested on macOS and Linux.</p>\n<p><b>Can I see how many steps tokentrim has processed?</b> The dashboard reports usage; the author’s test covered 28,854 steps.</p>\n<p>---</p>\n<p><a href=\"/tokentrim/claude-code-limit-maximizer/\">Get started with tokentrim free 4.0x limit extension</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does the free version already reduce cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. On the author’s 135 real conversations the free compaction saved 55‑70 % of billed cost, with a 6.9 % reduction from output trimming alone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What Python version do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Python 3.9 or newer. The toolkit is tested on macOS and Linux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I see how many steps tokentrim has processed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The dashboard reports usage; the author’s test covered 28,854 steps."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim free 4.0x limit extension",
+  "tokentrim free 55-70% cost reduction",
+  "tokentrim free 28,854 steps support"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "deac0bf03d",
+ "source": "seo"
+}
