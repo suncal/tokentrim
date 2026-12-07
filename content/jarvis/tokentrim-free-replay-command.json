@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-free-replay-command/",
+ "title": "tokentrim free replay command",
+ "h1": "tokentrim free replay command",
+ "description": "Yes, tokentrim includes a free replay command that lets you see exactly how many tokens you saved. On this site you can run the command locally and view",
+ "html": "<h1>tokentrim free replay command</h1>\n<p>Yes, tokentrim includes a free replay command that lets you see exactly how many tokens you saved. On this site you can run the command locally and view your own reduction numbers.</p>\n<h2>How to run the replay command on your machine</h2>\n<ol><li>Install tokentrim via the plugin or by cloning the repository.</li><li>Open a terminal in the tokentrim folder.</li><li>Run <code>python -m tokentrim replay</code> (or the equivalent entry‑point shown in the README).</li><li>The command prints a summary of tokens read, trimmed, and saved for each conversation.</li></ol>\n<h2>What you get and what it costs</h2>\n<ul><li>The replay command is part of the free, open‑source toolkit (Apache‑2.0).</li><li>No payment is required; all hooks, three strength profiles, and the dashboard are included at no charge.</li><li>It works on any machine with Python 3.9+ (macOS or Linux).</li><li>Nothing leaves your computer unless you choose a Pro feature.</li></ul>\n<h2>FAQ</h2>\n<p><b>What does the replay output show?</b> It lists the total tokens processed, how many were trimmed by the compaction window, and the percentage saved for each session.</p>\n<p><b>Do I need a Pro subscription to use the replay command?</b> No. The replay command is available in the free version along with cold‑cache alerts and the three strength profiles.</p>\n<p><b>Can I see my token usage over time?</b> Yes. The free dashboard (see the token dashboard page) displays daily usage and alerts when your cache is cold.</p>\n<p><a href=\"/tokentrim/tokentrim-free-replay-command/\">Run the free replay command now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What does the replay output show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It lists the total tokens processed, how many were trimmed by the compaction window, and the percentage saved for each session."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need a Pro subscription to use the replay command?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The replay command is available in the free version along with cold‑cache alerts and the three strength profiles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I see my token usage over time?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The free dashboard (see the token dashboard page) displays daily usage and alerts when your cache is cold."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim free replay command",
+  "tokentrim free cold-cache alert",
+  "tokentrim free strength profiles"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "d38b257dff",
+ "source": "seo"
+}
