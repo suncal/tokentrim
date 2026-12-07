@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-pro-invoice-request/",
+ "title": "Tokentrim Pro Invoice Request",
+ "h1": "Tokentrim Pro Invoice Request",
+ "description": "Tokentrim Pro lets you keep your Claude Code usage under budget while still enjoying a hosted dashboard and extra features. If you’re ready to pay for a",
+ "html": "<h1>Tokentrim Pro Invoice Request</h1>\n<p>Tokentrim Pro lets you keep your Claude Code usage under budget while still enjoying a hosted dashboard and extra features. If you’re ready to pay for a lifetime license or a monthly plan, you can request an invoice here.</p>\n<h2>How to request a Pro invoice</h2>\n<ol><li>Visit the <b>Tokentrim Pro Invoice Request</b> page.</li><li>Choose the plan you want: lifetime $49 or monthly $9.</li><li>Fill in your billing details and submit.</li><li>You’ll receive a confirmation email with the invoice attached.</li></ol>\n<h2>What you get with Pro</h2>\n<ul><li>Hosted dashboard on any device.</li><li>Monday digest of usage.</li><li>Weekly budget alert at 80%.</li><li>Slack totals.</li><li>Support for up to 3 machines.</li><li>All free features plus the Pro extras.</li></ul>\n<h2>FAQ</h2>\n<p><b>What is the difference between the lifetime and monthly plans?</b> The lifetime plan costs $49 once. The monthly plan is $9 per month. Both give you the same Pro features.</p>\n<p><b>Do I need to install anything to use the Pro dashboard?</b> No. The dashboard is hosted; you just log in from any device.</p>\n<p><b>Will my data leave my machine?</b> Nothing leaves your machine by default. The Pro dashboard only shows aggregated usage.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-pro-invoice-request/\">Request your Tokentrim Pro invoice now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the difference between the lifetime and monthly plans?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The lifetime plan costs $49 once. The monthly plan is $9 per month. Both give you the same Pro features."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to install anything to use the Pro dashboard?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The dashboard is hosted; you just log in from any device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my data leave my machine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing leaves your machine by default. The Pro dashboard only shows aggregated usage."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro invoice request"
+ ],
+ "updated": "2026-12-07",
+ "draft_id": "d3ab8cd1c8",
+ "source": "seo"
+}
