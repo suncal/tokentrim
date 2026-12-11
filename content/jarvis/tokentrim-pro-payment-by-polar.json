@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-pro-payment-by-polar/",
+ "title": "tokentrim pro payment by polar",
+ "h1": "tokentrim pro payment by polar",
+ "description": "Yes, you can buy the Pro version of tokentrim through Polar. On this page you choose the license, pay, and get a license key that unlocks the hosted",
+ "html": "<h1>tokentrim pro payment by polar</h1>\n<p>Yes, you can buy the Pro version of tokentrim through Polar. On this page you choose the license, pay, and get a license key that unlocks the hosted dashboard and extra limits.</p>\n<h2>How to purchase Pro on this site</h2>\n<ol><li>Open the <b>Pro payment</b> page (you are already here).</li><li>Click the <b>Buy Pro</b> button for either the lifetime ($49) or monthly ($9 / month) option.</li><li>Complete the checkout on Polar’s secure form.</li><li>After payment you receive a license key via email.</li><li>Enter the key in tokentrim’s settings to activate Pro features.</li></ol>\n<h2>What you get with a Pro license</h2>\n<ul><li>Hosted dashboard accessible from any device.</li><li>Monday digest and weekly budget alerts (trigger at 80 % usage).</li><li>Slack totals for token usage.</li><li>Ability to run Pro on up to <b>3 machines</b>.</li><li>All free features remain: all hooks, 3 strength profiles, replay command, local dashboard, daily budget guard, cold‑cache alert.</li></ul>\n<p>Pricing: <b>$49 one‑time</b> for the first 500 buyers, or <b>$9 per month</b>. Payments are processed by Polar.</p>\n<h2>FAQ</h2>\n<p><b>Is anything sent off my computer when I use Pro?</b> No. By default all processing stays on your machine; only the hosted dashboard communicates with the Polar service for licensing.</p>\n<p><b>Do I need to reinstall tokentrim after buying Pro?</b> No. Install tokentrim once (plugin or full git clone). After purchase just add the license key in the settings to enable Pro.</p>\n<p><b>Can I try Pro before paying?</b> The site does not offer a trial. You can use the free version indefinitely to evaluate the hooks and dashboard.</p>\n<p><a href=\"/tokentrim/\">Proceed to activate your Pro license</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is anything sent off my computer when I use Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. By default all processing stays on your machine; only the hosted dashboard communicates with the Polar service for licensing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to reinstall tokentrim after buying Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Install tokentrim once (plugin or full git clone). After purchase just add the license key in the settings to enable Pro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I try Pro before paying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The site does not offer a trial. You can use the free version indefinitely to evaluate the hooks and dashboard."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro payment by polar"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "d275c2d0bf",
+ "source": "seo"
+}
