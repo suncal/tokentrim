@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-monthly-subscription/",
+ "title": "Tokentrim Pro Monthly Subscription",
+ "h1": "Tokentrim Pro Monthly Subscription",
+ "description": "Tokentrim Pro lets you pay $9/month for a hosted dashboard, a weekly budget alert at 80%, and use the tool on up to 3 machines. You keep full control of",
+ "html": "<h1>Tokentrim Pro Monthly Subscription</h1>\n<p>Tokentrim Pro lets you pay $9/month for a hosted dashboard, a weekly budget alert at 80%, and use the tool on up to 3 machines. You keep full control of your data—nothing leaves your machine unless you choose to share.</p>\n<h2>How to Get Started</h2>\n<ol><li>Install the free toolkit or clone the repo.</li><li>Sign up for the Pro plan at the link above.</li><li>Log into the hosted dashboard from any browser.</li><li>View your token usage, set a daily budget guard, and receive a weekly digest.</li><li>If you hit 80 % of your budget, you get an alert in the dashboard and an optional Slack notification.</li></ol>\n<h2>What You Get</h2>\n<ul><li>Hosted dashboard on any device.</li><li>Monday digest of token usage.</li><li>Weekly budget alert at 80 %.</li><li>Slack totals for quick checks.</li><li>Use on up to 3 machines.</li><li>All data stays local unless you opt‑in to share.</li></ul>\n<h2>FAQ</h2>\n<p><b>What is the cost of the Pro plan?</b> $9 per month, billed through Polar. You can cancel anytime.</p>\n<p><b>Does Pro add any extra hooks or features to the free toolkit?</b> No. Pro adds a hosted dashboard, weekly digest, and budget alerts. All hooks are the same as the free version.</p>\n<p><b>Can I use Pro on multiple devices?</b> Yes. You can use it on up to 3 machines, all synced through the hosted dashboard.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/tokentrim-pro-monthly-subscription/\">Get the Tokentrim Pro Monthly Subscription now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the cost of the Pro plan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "$9 per month, billed through Polar. You can cancel anytime."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Pro add any extra hooks or features to the free toolkit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Pro adds a hosted dashboard, weekly digest, and budget alerts. All hooks are the same as the free version."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use Pro on multiple devices?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. You can use it on up to 3 machines, all synced through the hosted dashboard."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro monthly subscription",
+  "tokentrim pro dashboard on any device",
+  "tokentrim pro weekly budget alert"
+ ],
+ "updated": "2026-12-11",
+ "draft_id": "d03daee4f6",
+ "source": "seo"
+}
