@@ -243,6 +243,37 @@ def rule_read_text(tool, inp, cfg, session):
         % (os.path.basename(path), size // 1024, "{:,}".format(size // 4), ol))
 
 
+# A PDF tool in command position (line start or after ; | & ( ), with quoted text removed first,
+# so a commit message or echo that only mentions pdftotext is left alone.
+PDF_CMD = re.compile(r"(^|[;|&(\n])\s*(sudo\s+|xargs\s+|time\s+)?(pdftotext|pdftohtml|mutool\s+draw)\b")
+PDF_PY = re.compile(r"\b(import|from)\s+(pypdf|PyPDF2|fitz|pdfplumber|pdfminer)\b")
+QUOTED = re.compile(r"'[^']*'|\"(?:\\.|[^\"\\])*\"", re.S)
+
+
+def rule_pdf_subagent(tool, inp, event, session):
+    """Main session only: PDF text goes to a lean sub-agent, so the main context gets a summary."""
+    if event.get("agent_id"):          # present only when a sub-agent makes the call
+        return
+    if tool == "Read":
+        key = inp.get("file_path") or ""
+        if not key.lower().endswith(".pdf"):
+            return
+    elif tool == "Bash":
+        key = inp.get("command") or ""
+        if not (PDF_CMD.search(QUOTED.sub("''", key)) or PDF_PY.search(key)):
+            return
+    else:
+        return
+    if _seen(session, "pdf|" + key):
+        return                          # asked twice: it really needs it here
+    _saving("pdf_subagent", tool, 0, 0, est=True)
+    _deny(
+        "tokentrim: PDF text is read in a sub-agent, not the main session. Call the Agent tool with "
+        "subagent_type \"lean\" and ask it to extract the PDF (pdftotext -layout) and report back only "
+        "what you need (requirements, dates, amounts, page refs) in a short list. If you really must "
+        "read it here, repeat the same call and it will go through.")
+
+
 # ---------------------------------------------------------------- PostToolUse
 
 def _post(new_response, note):
@@ -498,6 +529,8 @@ def main():
                 rule_read_image(tool, inp, cfg)
             if on("rule_outline", True):
                 rule_read_text(tool, inp, cfg, event.get("session_id") or "")
+            if on("rule_pdf_subagent", False):
+                rule_pdf_subagent(tool, inp, event, event.get("session_id") or "")
         elif event_name == "post":
             tool = event.get("tool_name") or ""
             resp = event.get("tool_response")

@@ -12,6 +12,7 @@ DEFAULTS = {
     "rule_bash": True,
     "rule_mcp": True,
     "rule_meter": True,
+    "rule_pdf_subagent": False,      # main session: send PDF reads (Read *.pdf, pdftotext) to a lean sub-agent
     "budget_guard": False,           # daily budget: off until you pick one in the dashboard
     "budget_usd": 20,
     "budget_block": False,

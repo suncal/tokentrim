@@ -207,6 +207,47 @@ class Hooks(unittest.TestCase):
         self.assertEqual((r.returncode, r.stdout), (0, ""))
 
 
+class PdfSubagent(unittest.TestCase):
+    def setUp(self):
+        self.home = tempfile.mkdtemp()
+
+    def _on(self, value=True):
+        os.makedirs(os.path.join(self.home, ".config", "tokentrim"))
+        with open(os.path.join(self.home, ".config", "tokentrim", "config.json"), "w") as fh:
+            json.dump({"rule_pdf_subagent": value}, fh)
+
+    def _deny(self, out):
+        return bool(out) and out["hookSpecificOutput"].get("permissionDecision") == "deny"
+
+    def test_off_by_default(self):
+        ev = {"tool_name": "Bash", "session_id": "p", "tool_input": {"command": "pdftotext -layout a.pdf -"}}
+        self.assertIsNone(run_hook("pre", ev, self.home))
+
+    def test_main_session_pdf_denied_then_allowed_on_repeat(self):
+        self._on()
+        for inp, tool in (({"command": "pdftotext -layout bid.pdf - | head"}, "Bash"),
+                          ({"command": "cd d && pdftotext x.pdf -"}, "Bash"),
+                          ({"command": "python3 - <<EOF\nfrom pypdf import PdfReader\nEOF"}, "Bash"),
+                          ({"command": "python3 -c 'import pypdf'"}, "Bash"),
+                          ({"file_path": "/tmp/RFP.PDF"}, "Read")):
+            ev = {"tool_name": tool, "session_id": "p", "tool_input": inp}
+            out = run_hook("pre", ev, self.home)
+            self.assertTrue(self._deny(out), inp)
+            self.assertIn("lean", out["hookSpecificOutput"]["permissionDecisionReason"])
+            self.assertIsNone(run_hook("pre", ev, self.home))  # escape hatch
+
+    def test_subagent_and_other_commands_pass(self):
+        self._on()
+        sub = {"tool_name": "Bash", "session_id": "p", "agent_id": "a1",
+               "tool_input": {"command": "pdftotext -layout bid.pdf -"}}
+        self.assertIsNone(run_hook("pre", sub, self.home))
+        for cmd in ("ls *.pdf", "grep -n pdftotextish notes.md", "open bid.pdf",
+                    'git commit -m "route pdftotext/pypdf calls"', "echo 'use pdftotext'",
+                    "grep -rn pdftotext src/"):
+            ev = {"tool_name": "Bash", "session_id": "p", "tool_input": {"command": cmd}}
+            self.assertIsNone(run_hook("pre", ev, self.home), cmd)
+
+
 class Plugin(unittest.TestCase):
     SHOT = {"tool_name": "mcp__Claude_Browser__computer", "tool_input": {"action": "screenshot"}}
 
