@@ -1,0 +1,45 @@
+{
+ "path": "/tokentrim-pro-80-budget-alert/",
+ "title": "tokentrim pro 80% budget alert",
+ "h1": "tokentrim pro 80% budget alert",
+ "description": "Yes, tokentrim Pro can warn you when your Claude Code usage reaches 80% of your daily budget. Install the Pro plugin, enable the budget guard, and the",
+ "html": "<h1>tokentrim pro 80% budget alert</h1>\n<p>Yes, tokentrim Pro can warn you when your Claude Code usage reaches 80% of your daily budget. Install the Pro plugin, enable the budget guard, and the dashboard will send you an alert before you exceed your limit.</p>\n<h2>How the 80 % budget alert works for a single machine</h2>\n<ol><li>Install the Pro package (either as a plugin or via <code>git clone</code>).</li><li>Open the hosted dashboard on your device.</li><li>Set your daily token budget in the <b>Budget Guard</b> panel.</li><li>When usage reaches 80 % of that budget, the dashboard shows a clear warning and sends a Slack notification (if configured).</li></ol>\n<h2>What you get and the cost</h2>\n<ul><li>Hosted dashboard that works on any device.</li><li>Daily budget guard with an 80 % alert.</li><li>Weekly budget summary and Monday digest.</li><li>Slack totals and alerts.</li><li>Up to 3 machines can run the Pro license.</li><li>Free tier includes all hooks, 3 strength profiles, replay, local dashboard, and cold‑cache alerts.</li></ul>\n<p><b>Pricing</b>: $49 for a lifetime license (first 500 buyers) or $9 per month. Payments are processed by Polar.</p>\n<h2>FAQ</h2>\n<p><b>Does the alert require an internet connection?</b> No. The alert is generated locally; only the hosted dashboard is optional and can run on any device you choose.</p>\n<p><b>Can I use the 80 % alert with the free version?</b> The free version includes a daily budget guard, but the 80 % threshold and Slack integration are Pro features.</p>\n<p><b>What Python version do I need?</b> Python 3.9 or newer is required; the tool is tested on macOS and Linux.</p>\n<p><a href=\"/tokentrim/claude-code-token-budgeting/\">Get started with tokentrim Pro and enable the 80 % budget alert</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Pricing**: $49 for a lifetime license (first 500 buyers) or $9 per month. Payments are processed by Polar.  \n\n## FAQ  \n\n**Does the alert require an internet connection?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The alert is generated locally; only the hosted dashboard is optional and can run on any device you choose."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use the 80 % alert with the free version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The free version includes a daily budget guard, but the 80 % threshold and Slack integration are Pro features."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What Python version do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Python 3.9 or newer is required; the tool is tested on macOS and Linux."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro 80% budget alert"
+ ],
+ "updated": "2026-12-15",
+ "draft_id": "db787b0c45",
+ "source": "seo"
+}
