@@ -1,0 +1,47 @@
+{
+ "path": "/tokentrim-pro-pricing-details/",
+ "title": "tokentrim pro pricing details",
+ "h1": "tokentrim pro pricing details",
+ "description": "Yes, tokentrim offers a paid Pro tier. On this page you see the exact cost, what’s included, and how to purchase.",
+ "html": "<h1>tokentrim pro pricing details</h1>\n<p>Yes, tokentrim offers a paid Pro tier. On this page you see the exact cost, what’s included, and how to purchase.</p>\n<h2>How it works for a single developer who wants a hosted dashboard</h2>\n<ol><li>Install the free toolkit (plugin or <code>git clone</code>).</li><li>Upgrade to Pro by paying $49 once (lifetime) or $9 each month.</li><li>After payment you receive a hosted dashboard that syncs to any device.</li><li>The dashboard shows daily usage, a Monday digest, and alerts when you reach 80 % of your budget.</li><li>You can connect up to three machines to the same Pro account.</li></ol>\n<h2>What you get and the limits</h2>\n<ul><li><b>Free tier</b>: all Claude Code hooks, three strength profiles, replay command, local dashboard, daily‑budget guard, cold‑cache alert.</li><li><b>Pro tier (lifetime $49 or $9 / month)</b>: hosted dashboard accessible from any device, Monday digest email, weekly budget alert at 80 %, Slack totals, support for up to three machines.</li><li>Nothing leaves your machine unless you enable the hosted dashboard.</li><li>Requires Python 3.9+; works on macOS and Linux.</li></ul>\n<h2>FAQ</h2>\n<p><b>What payment methods are accepted?</b> Payments are processed through Polar, which handles credit‑card transactions for both the one‑time $49 offer and the $9 / month subscription.</p>\n<p><b>Is there any support included with Pro?</b> Pro adds the hosted dashboard, email digests, and Slack totals. Direct support is not part of the Pro package; you can contact support@boltak.com for assistance.</p>\n<p><b>Can I try Pro before buying?</b> The site does not offer a free trial. You can use the full free toolkit to evaluate the token‑saving hooks before deciding to upgrade.</p>\n<p><b>Will my data leave my computer?</b> Only the optional hosted dashboard sends data to the cloud. All other features run locally on your machine.</p>\n<p><b>How many machines can I use with a Pro license?</b> Up to three machines can share the same Pro subscription.</p>\n<p>Ready to add the hosted dashboard and budget alerts? <a href=\"/tokentrim/claude-code-token-dashboard/\">Upgrade to Pro now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What payment methods are accepted?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Payments are processed through Polar, which handles credit‑card transactions for both the one‑time $49 offer and the $9 / month subscription."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there any support included with Pro?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pro adds the hosted dashboard, email digests, and Slack totals. Direct support is not part of the Pro package; you can contact support@boltak.com for assistance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I try Pro before buying?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The site does not offer a free trial. You can use the full free toolkit to evaluate the token‑saving hooks before deciding to upgrade."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "tokentrim pro pricing details",
+  "tokentrim pro support options",
+  "tokentrim pro payment methods"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d0fc1bf030",
+ "source": "seo"
+}
