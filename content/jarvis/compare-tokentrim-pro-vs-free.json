@@ -1,0 +1,45 @@
+{
+ "path": "/compare-tokentrim-pro-vs-free/",
+ "title": "Compare tokentrim Pro vs Free",
+ "h1": "Compare tokentrim Pro vs Free",
+ "description": "tokentrim trims Claude Code output, reads files in ranges, and spools long responses to disk. Choose the free or Pro version to match your budget and",
+ "html": "<h1>Compare tokentrim Pro vs Free</h1>\n<p>tokentrim trims Claude Code output, reads files in ranges, and spools long responses to disk. Choose the free or Pro version to match your budget and workflow.</p>\n<h2>How it works for a solo developer who wants to keep costs low</h2>\n<ol><li>Install the free toolkit via <code>git clone</code> or as a plugin.</li><li>Run your Claude Code sessions as usual.</li><li>The toolkit automatically trims tool output and summarizes earlier conversation, cutting re‑read history by 75%.</li><li>The replay command shows your exact usage.</li><li>All data stays on your machine; nothing is sent externally.</li></ol>\n<h2>What you get / what it costs / limits</h2>\n<ul><li><b>Free</b>: All hooks, 3 strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li><b>Pro</b>: $49 lifetime for the first 500 buyers or $9/month. Adds a hosted dashboard on any device, weekly budget with an 80% alert, and support for up to 3 machines.</li></ul>\n<p>Both versions run on Python 3.9+ and work on macOS and Linux.</p>\n<h2>FAQ</h2>\n<p><b>What is the biggest benefit of the Pro version?</b> Pro adds a hosted dashboard on any device, a weekly budget with an 80% alert, and support for up to three machines.</p>\n<p><b>Will my data leave my computer?</b> No. By default, nothing leaves your machine.</p>\n<p><b>Can I upgrade from free to Pro later?</b> Yes. Purchase the Pro license and the toolkit will sync your settings to the hosted dashboard.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/\">Get started with the free version → /tokentrim/</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is the biggest benefit of the Pro version?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pro adds a hosted dashboard on any device, a weekly budget with an 80% alert, and support for up to three machines."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my data leave my computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. By default, nothing leaves your machine."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I upgrade from free to Pro later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Purchase the Pro license and the toolkit will sync your settings to the hosted dashboard."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "compare tokentrim pro vs free"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "dfc9436fc7",
+ "source": "seo"
+}
