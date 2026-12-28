@@ -1,0 +1,45 @@
+{
+ "path": "/buy-tokentrim-pro-monthly/",
+ "title": "Buy Tokentrim Pro Monthly",
+ "h1": "Buy Tokentrim Pro Monthly",
+ "description": "Tokentrim Pro Monthly gives you a hosted dashboard, Monday digest, weekly budget alerts, and Slack totals—all for $9/month. With Pro you can manage up to",
+ "html": "<h1>Buy Tokentrim Pro Monthly</h1>\n<p>Tokentrim Pro Monthly gives you a hosted dashboard, Monday digest, weekly budget alerts, and Slack totals—all for $9/month. With Pro you can manage up to three machines and keep your token usage under control.</p>\n<h2>How it works for a busy developer</h2>\n<ol><li>Install the free local toolkit on your machine.</li><li>Enable the Pro dashboard by logging in at the hosted URL.</li><li>Set your weekly budget and receive an alert when it hits 80%.</li><li>View daily totals in Slack or on the dashboard.</li><li>Stop at any time—no data leaves your machine unless you choose to share it.</li></ol>\n<h2>What you get / what it costs</h2>\n<ul><li><b>Pro lifetime</b>: $49 once for the first 500 buyers.</li><li><b>Pro monthly</b>: $9/month.</li><li><b>Features</b>: hosted dashboard on any device, Monday digest, weekly budget alert at 80%, Slack totals, support for up to three machines.</li><li><b>All free features remain</b>: hooks, three strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li></ul>\n<h2>FAQ</h2>\n<p><b>Does Pro require a separate installation?</b> No. Install the free toolkit locally and then activate Pro via the hosted dashboard.</p>\n<p><b>Will my data leave my machine?</b> Nothing leaves your machine by default. Only the dashboard data you choose to share is sent.</p>\n<p><b>Can I upgrade later?</b> Yes. Switch from free to Pro at any time through the dashboard.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/buy-tokentrim-pro-monthly/\">Buy Tokentrim Pro Monthly</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does Pro require a separate installation?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Install the free toolkit locally and then activate Pro via the hosted dashboard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will my data leave my machine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing leaves your machine by default. Only the dashboard data you choose to share is sent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I upgrade later?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Switch from free to Pro at any time through the dashboard."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "buy tokentrim pro monthly"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "dae97b864d",
+ "source": "seo"
+}
