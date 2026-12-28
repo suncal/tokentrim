@@ -1,0 +1,45 @@
+{
+ "path": "/activate-tokentrim-pro-dashboard/",
+ "title": "Activate Tokentrim Pro Dashboard",
+ "h1": "Activate Tokentrim Pro Dashboard",
+ "description": "Activate the Pro dashboard to see your Claude Code usage on any device. The dashboard shows daily summaries, a Monday digest, and Slack totals.",
+ "html": "<h1>Activate Tokentrim Pro Dashboard</h1>\n<p>Activate the Pro dashboard to see your Claude Code usage on any device. The dashboard shows daily summaries, a Monday digest, and Slack totals.</p>\n<h2>How to enable the Pro dashboard</h2>\n<ol><li>Install the full Tokentrim toolkit with <code>git clone</code> or as a plugin.</li><li>Go to the activation page.</li><li>Log in with your credentials.</li><li>The hosted dashboard appears in any browser.</li><li>Set a weekly budget; you’ll get an alert when you reach 80%.</li><li>Review daily summaries and Slack totals from the dashboard.</li></ol>\n<h2>What you get</h2>\n<ul><li><b>Free</b>: all hooks, 3 strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li><b>Pro</b>: $49 lifetime (first 500 buyers) or $9/month.</li></ul>\n<p>Pro adds a hosted dashboard, Monday digest, weekly budget alert at 80%, Slack totals, and support for up to 3 machines.</p>\n<h2>FAQ</h2>\n<p><b>Q: Does the Pro dashboard store my data on a server?</b> A: Nothing leaves your machine by default; the hosted dashboard is a read‑only view of your local data.</p>\n<p><b>Q: Can I use the Pro dashboard on multiple devices?</b> A: Yes, the hosted dashboard is accessible from any device.</p>\n<p><b>Q: How do I activate the Pro dashboard?</b> A: Visit the activation page at <code>/tokentrim/activate-tokentrim-pro-dashboard/</code> and follow the prompts.</p>\n<p><a href=\"/tokentrim/activate-tokentrim-pro-dashboard/\">Activate Tokentrim Pro Dashboard</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Q: Does the Pro dashboard store my data on a server?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A: Nothing leaves your machine by default; the hosted dashboard is a read‑only view of your local data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Q: Can I use the Pro dashboard on multiple devices?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A: Yes, the hosted dashboard is accessible from any device."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Q: How do I activate the Pro dashboard?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A: Visit the activation page at `/tokentrim/activate-tokentrim-pro-dashboard/` and follow the prompts."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "activate tokentrim pro dashboard"
+ ],
+ "updated": "2026-12-28",
+ "draft_id": "d9948492a2",
+ "source": "seo"
+}
