@@ -1,0 +1,45 @@
+{
+ "path": "/get-tokentrim-pro-lifetime/",
+ "title": "Get Tokentrim Pro Lifetime",
+ "h1": "Get Tokentrim Pro Lifetime",
+ "description": "You can buy a one‑time lifetime license for Tokentrim Pro. The $49 license gives you a hosted dashboard, Monday digest, weekly budget alerts, Slack",
+ "html": "<h1>Get Tokentrim Pro Lifetime</h1>\n<p>You can buy a one‑time lifetime license for Tokentrim Pro. The $49 license gives you a hosted dashboard, Monday digest, weekly budget alerts, Slack totals, and use on up to three machines.</p>\n<h2>How to add Pro to your existing Tokentrim install</h2>\n<ol><li>Open the Tokentrim dashboard at <code>/tokentrim/claude-code-token-dashboard/</code>.</li><li>Click <b>Upgrade to Pro</b> and choose the <b>Lifetime</b> option.</li><li>Pay $49 through the Polar checkout.</li><li>After payment, the Pro features appear automatically in your dashboard.</li></ol>\n<h2>What you get with the lifetime license</h2>\n<ul><li>Hosted dashboard that works on any device.</li><li>Monday digest email summarising token usage.</li><li>Weekly budget alert that triggers at 80 % of your set limit.</li><li>Slack integration showing total token consumption.</li><li>Ability to run Pro on up to <b>3 machines</b>.</li><li>All free features remain: all hooks, 3 strength profiles, replay command, daily budget guard, cold‑cache alert.</li></ul>\n<h2>FAQ</h2>\n<p><b>When does the Pro license activate?</b> Immediately after the $49 payment is confirmed; the dashboard updates in the same session.</p>\n<p><b>Can I still use Tokentrim locally?</b> Yes. By default nothing leaves your machine. The hosted dashboard is an optional view of your local data.</p>\n<p><b>What if I need more than three machines?</b> The lifetime license covers up to three machines. Additional machines would require a separate purchase.</p>\n<p><a href=\"/tokentrim/\">Buy Tokentrim Pro Lifetime now</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "When does the Pro license activate?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Immediately after the $49 payment is confirmed; the dashboard updates in the same session."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I still use Tokentrim locally?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. By default nothing leaves your machine. The hosted dashboard is an optional view of your local data."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What if I need more than three machines?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The lifetime license covers up to three machines. Additional machines would require a separate purchase."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "get tokentrim pro lifetime"
+ ],
+ "updated": "2026-12-29",
+ "draft_id": "dc56c3e0c1",
+ "source": "seo"
+}
