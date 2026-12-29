@@ -1,0 +1,45 @@
+{
+ "path": "/install-tokentrim-pro-plugin/",
+ "title": "Install Tokentrim Pro Plugin",
+ "h1": "Install Tokentrim Pro Plugin",
+ "description": "Install Tokentrim Pro as a plugin and get a hosted dashboard, Monday digest, weekly budget alerts, and Slack totals—all for a one‑time $49 or $9/month.",
+ "html": "<h1>Install Tokentrim Pro Plugin</h1>\n<p>Install Tokentrim Pro as a plugin and get a hosted dashboard, Monday digest, weekly budget alerts, and Slack totals—all for a one‑time $49 or $9/month. The plugin keeps everything on your machine by default and works with Python 3.9+ on macOS and Linux.</p>\n<h2>How it works for a single machine</h2>\n<ol><li>Clone the repo or install the plugin with pip.</li><li>Run <code>tokentrim install-pro</code> to enable the hosted dashboard.</li><li>The plugin automatically tracks token usage, shows a daily budget guard, and alerts you when you hit 80% of your limit.</li><li>You can view your token history and summaries in the dashboard or via the command line.</li></ol>\n<h2>What you get / cost / limits</h2>\n<ul><li>Free core hooks, 3 strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li>Pro: hosted dashboard on any device, Monday digest, weekly budget alert at 80%, Slack totals, up to 3 machines.</li><li>Pricing: one‑time $49 for the first 500 buyers, or $9/month.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *Does the Pro plugin affect my privacy?* Answer: Nothing leaves your machine by default. All data stays local unless you choose to send it to the hosted dashboard.</p>\n<p><b>Question?</b> *Can I use the plugin on multiple machines?* Answer: Yes, Pro allows up to 3 machines per license.</p>\n<p><b>Question?</b> *What if I need a team dashboard?* Answer: A shared team dashboard is in development; you can request a paid team audit.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/install-tokentrim-pro-plugin/\">Get started with the Tokentrim Pro plugin</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Does the Pro plugin affect my privacy?* Answer: Nothing leaves your machine by default. All data stays local unless you choose to send it to the hosted dashboard."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I use the plugin on multiple machines?* Answer: Yes, Pro allows up to 3 machines per license."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*What if I need a team dashboard?* Answer: A shared team dashboard is in development; you can request a paid team audit."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "install tokentrim pro plugin"
+ ],
+ "updated": "2026-12-29",
+ "draft_id": "d44ec3a6c0",
+ "source": "seo"
+}
