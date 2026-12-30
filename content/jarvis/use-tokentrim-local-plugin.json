@@ -1,0 +1,45 @@
+{
+ "path": "/use-tokentrim-local-plugin/",
+ "title": "Use Tokentrim Local Plugin",
+ "h1": "Use Tokentrim Local Plugin",
+ "description": "Tokentrim is a free, open‑source toolkit that trims Claude Code output and manages token usage locally. Install it as a plugin or clone the repo to start",
+ "html": "<h1>Use Tokentrim Local Plugin</h1>\n<p>Tokentrim is a free, open‑source toolkit that trims Claude Code output and manages token usage locally. Install it as a plugin or clone the repo to start saving on your Claude conversations.</p>\n<h2>How it works for a local Claude user</h2>\n<ol><li>Add the Tokentrim plugin to your Claude Code environment.</li><li>When you run a prompt, Tokentrim trims the tool output, reads only the needed file ranges, and writes long output to disk.</li><li>The plugin keeps a compaction window that summarizes earlier conversation, reducing re‑read history by 75%.</li><li>The replay command lets you see your own savings and token counts.</li></ol>\n<h2>What you get and costs</h2>\n<ul><li><b>Free</b>: all hooks, 3 strength profiles, replay, dashboard, daily budget guard, cold‑cache alert.</li><li><b>Pro</b>: $49 lifetime (first 500 buyers) or $9/month. Adds a hosted dashboard, Monday digest, weekly budget alert at 80%, Slack totals, and support for up to 3 machines.</li><li>No data leaves your machine unless you opt in.</li><li>Requires Python 3.9+, works on macOS and Linux.</li></ul>\n<h2>FAQ</h2>\n<p><b>Question?</b> *How much can I save?* Answer: In 135 real conversations, history re‑read was cut by 75%, limits lasted 4.0x longer, and billed cost fell roughly 55‑70%. Shrinking tool output alone saved 6.9%.</p>\n<p><b>Question?</b> *Do I need to pay for the plugin?* Answer: The core plugin is free. Pro features are optional and start at $9/month.</p>\n<p><b>Question?</b> *Can I use it on multiple machines?* Answer: Yes, Pro lets you use it on up to 3 machines.</p>\n<p><a href=\"https://suncal.github.io/tokentrim/use-tokentrim-local-plugin/\">Get started with the Tokentrim local plugin</a></p>",
+ "ld": [
+  {
+   "@context": "https://schema.org",
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*How much can I save?* Answer: In 135 real conversations, history re‑read was cut by 75%, limits lasted 4.0x longer, and billed cost fell roughly 55‑70%. Shrinking tool output alone saved 6.9%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Do I need to pay for the plugin?* Answer: The core plugin is free. Pro features are optional and start at $9/month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Question?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "*Can I use it on multiple machines?* Answer: Yes, Pro lets you use it on up to 3 machines."
+     }
+    }
+   ]
+  }
+ ],
+ "keywords": [
+  "use tokentrim local plugin"
+ ],
+ "updated": "2026-12-30",
+ "draft_id": "d6e09b3799",
+ "source": "seo"
+}
